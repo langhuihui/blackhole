@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>黑洞飞船 - 引力模拟游戏</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    
+    body {
+      background: #0A0A0F;
+      overflow: hidden;
+      font-family: 'Roboto', sans-serif;
+    }
+    
+    #game-container {
+      width: 100vw;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+    
+    canvas {
+      display: block;
+    }
+    
+    /* dat.GUI 样式覆盖 */
+    .dg.ac {
+      z-index: 1000 !important;
+    }
+    
+    /* 操作提示 */
+    #controls-hint {
+      position: fixed;
+      bottom: 20px;
+      left: 50%;
+      transform: translateX(-50%);
+      color: #B0B0B0;
+      font-size: 14px;
+      background: rgba(18, 18, 26, 0.8);
+      padding: 10px 20px;
+      border-radius: 8px;
+      border: 1px solid rgba(0, 212, 255, 0.3);
+      backdrop-filter: blur(10px);
+      z-index: 100;
+    }
+    
+    #controls-hint span {
+      color: #00D4FF;
+      font-weight: 500;
+    }
+  </style>
+</head>
+<body>
+  <div id="game-container"></div>
+  <div id="controls-hint">
+    <span>W/↑</span> 推进 | <span>A/←</span> 左转 | <span>D/→</span> 右转 | <span>R</span> 重置位置
+  </div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
